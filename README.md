@@ -4,7 +4,7 @@
 
 **Plataforma gratuita para aprender linguagem C do zero, com teoria, quizzes e desafios compilados de verdade no navegador.**
 
-[![Acessar o site](https://img.shields.io/badge/Acessar-o%20site-982424?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erickspohr.github.io/aprenda/)
+[![Acessar o site](https://img.shields.io/badge/Acessar-o%20site-982424?style=for-the-badge&logo=googlechrome&logoColor=white)](https://erickspohr.github.io/Aprenda.C/)
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
@@ -76,7 +76,7 @@ A verificação da abordagem impede, por exemplo, imprimir `Soma: 55` direto em 
 ## Estrutura
 
 ```
-aprenda/
+Aprenda.C/
 ├── index.html          # Página inicial, trilha e progresso geral
 ├── script.js           # Navegação e progresso da página inicial
 ├── style.css
@@ -96,8 +96,8 @@ Feito só com HTML, CSS e JavaScript puro, sem frameworks e sem backend próprio
 Não há build. Basta servir a pasta com qualquer servidor estático:
 
 ```bash
-git clone https://github.com/ErickSpohr/aprenda.git
-cd aprenda
+git clone https://github.com/ErickSpohr/Aprenda.C.git
+cd Aprenda.C
 python -m http.server 8000
 ```
 
